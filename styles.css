@@ -1,0 +1,55 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #f6f5f0;
+  color: #243528;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+main { width: min(1040px, 92%); margin: 3rem auto; }
+h1 { font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.15; }
+h2 { margin: 0; font-size: 1.35rem; }
+p { margin: .5rem 0 1.25rem; }
+.cards { display: grid; gap: 1.25rem; align-items: start; }
+
+.card {
+  padding: clamp(1rem, 3vw, 1.75rem);
+  background: white;
+  border: 1px solid #d7ddd4;
+  border-radius: 1rem;
+}
+
+img { display: block; width: 100%; height: auto; }
+.preview { border-radius: .6rem; }
+button { font: inherit; cursor: pointer; }
+button:focus-visible { outline: 3px solid #2858a1; outline-offset: 3px; }
+.actions, .thumbnails { display: flex; align-items: center; gap: .75rem; flex-wrap: wrap; margin-top: 1rem; }
+
+.like-btn {
+  padding: .6rem 1rem;
+  border: 1px solid #516455;
+  border-radius: 2rem;
+  color: #263d2c;
+  background: white;
+}
+
+.like-btn:hover { background: #edf3ed; }
+.like-btn[aria-pressed="true"] { background: #294d36; color: white; }
+
+.thumb {
+  width: 4.6rem;
+  padding: 3px;
+  border: 2px solid transparent;
+  border-radius: .5rem;
+  background: white;
+}
+
+.thumb img { border-radius: .2rem; }
+.thumb:hover { border-color: #a2ada3; }
+.thumb[aria-pressed="true"] { border-color: #294d36; }
+
+@media (min-width: 760px) {
+  .cards { grid-template-columns: repeat(2, 1fr); }
+}
